@@ -1,0 +1,18 @@
+# secret keys
+.env
+
+# virtual environment
+venv/
+
+# Python junk
+__pycache__/
+*.pyc
+
+# our vector database (we create this in Step 3)
+chroma_db/
+
+# Mac system files
+.DS_Store
+
+# PDFs (users upload their own)
+data/*.pdf
